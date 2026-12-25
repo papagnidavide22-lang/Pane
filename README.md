@@ -13,7 +13,7 @@
 <p align="center">
   <img alt="macOS 26+" src="https://img.shields.io/badge/macOS-26%2B-000000?logo=apple&logoColor=white">
   <img alt="Apple silicon" src="https://img.shields.io/badge/Apple%20silicon-M1%20and%20later-0A84FF">
-  <img alt="Version 0.2.1" src="https://img.shields.io/badge/version-0.2.1-5E5CE6">
+  <img alt="Version 0.2.2" src="https://img.shields.io/badge/version-0.2.2-5E5CE6">
   <img alt="11 languages" src="https://img.shields.io/badge/languages-11-30D158">
   <img alt="Free" src="https://img.shields.io/badge/price-free-FF9F0A">
 </p>
@@ -43,6 +43,8 @@ It is built for people who work with screens all day: video and AV professionals
 
 ## What's new in 0.2
 
+**0.2.2** makes Pane steadier: unconfirmed changes go back even after a crash, streams restart after a loose cable, video filters and the menu panel are fixed. [0.2.2 release notes](../../releases/tag/v0.2.2)
+
 - **Show instead of list.** Pick a resolution from five drawn screens. The LED wall is drawn in true proportion as you type, the equalizer is a curve you drag, calibration is three step cards, shortcuts show as keycaps.
 - **Clearer pages.** A glass header on every display page with a summary of how Pane reaches it, icons on sections, big bars for brightness, contrast and volume.
 - **Updates from GitHub.** Pane checks once a day and offers the download. Nothing about you or your Mac is sent.
@@ -71,7 +73,7 @@ Pane covers what you expect from a display utility — flexible HiDPI, virtual d
 
 Changing displays can leave you with a black screen. Pane is designed so that never sticks:
 
-- **Every risky change asks “Keep?”** on every screen and reverts by itself if you don't answer (resolution, refresh, rotation, EDID, colour mode).
+- **Every risky change asks “Keep?”** on every screen and reverts by itself if you don't answer (resolution, refresh, rotation, EDID, colour mode). If Pane quits or crashes meanwhile, resolution, refresh, rotation and custom timings still go back: at once, or when you open Pane again.
 - **⌃⌥⌘Z undoes** the last command, up to 10 steps.
 - **Reset to macOS defaults** always takes a backup first, and the reset itself can be undone.
 - **Configuration protection** keeps resolution, refresh rate, rotation, colour profile, main display and mirroring the way you set them.
@@ -103,7 +105,7 @@ Changing displays can leave you with a black screen. Pane is designed so that ne
 
 ### Picture in Picture and streaming
 - **Picture in Picture** of any display or of chosen windows, with zoom, crop, rotation, opacity, click-through and filters.
-- **Stream** a display full screen onto another one — including **strip folding** for LED walls fed by a standard video output.
+- **Stream** a display full screen onto another one — including **strip folding** for LED walls fed by a standard video output. Streams adapt when the resolution changes and restart by themselves after a short disconnection.
 
 ### Custom resolutions and timings
 - **Timing calculator**: CVT, CVT-RB, CVT-RB v2, GTF and CTA-861, editable down to porches, sync polarity and pixel clock; video rates (59.94, 29.97, 23.976).
@@ -112,7 +114,7 @@ Changing displays can leave you with a black screen. Pane is designed so that ne
 - EDID viewer with export (bin, hex, base64, C array) and *experimental* EDID write.
 
 ### LED walls
-- **Wall planner**: pixels per cabinet, cabinet size and count → canvas, total pixels, dimensions, pixel pitch, aspect ratio and the processor ports you need.
+- **Wall planner**: pixels per cabinet, cabinet size and count → canvas, total pixels, dimensions, pixel pitch, aspect ratio and the processor ports you need. Save your own cabinets as favourites.
 - **Output planning**: common outputs, refresh, number of strips, the canvas timing (CVT-RB v2) and a cabinet test grid.
 - **Novastar control** for the VX series (VX4S, VX6s, VX16S, VX600, VX1000, VX Pro, J6, NovaPro, MCTRL) and the **H series**: brightness, input, presets, freeze, black, test patterns. Built-in simulators let you try everything without a processor.
 
@@ -128,10 +130,10 @@ Changing displays can leave you with a black screen. Pane is designed so that ne
 
 ### Scenes and automation
 - **Scenes** apply brightness, resolution, refresh rate, HDR and colour profile per display, plus Night Shift, True Tone and keep-awake, in one click from the menu bar or a shortcut.
-- **Triggers**: at a time of day, when a display connects, when ambient light goes above or below a level.
+- **Triggers**: at a time of day (applied on wake if the Mac was asleep), when a display connects, when ambient light goes above or below a level.
 
 ### Audio
-- **Software audio** for outputs that have no volume control (HDMI, DisplayPort, many docks): volume, mute, gain, balance, soft limiter, 10-band equalizer, bass and treble, mono, channel swap, polarity.
+- **Software audio** for outputs that have no volume control (HDMI, DisplayPort, many docks): volume, mute, gain, balance, soft limiter, 10-band equalizer, bass and treble, mono, channel swap, polarity. It follows the Mac's output when you switch.
 
 ### Keyboard
 - Brightness and volume keys for external monitors (the one under the pointer, the main one or all), modern or classic on-screen indicator.
@@ -182,7 +184,7 @@ Changing displays can leave you with a black screen. Pane is designed so that ne
 
 **Requirements:** a Mac with Apple silicon (M1 or later) and macOS 26 or later.
 
-1. Download **Pane-0.2.1.dmg** from [Releases](../../releases/latest).
+1. Download **Pane-0.2.2.dmg** from [Releases](../../releases/latest).
 2. Open it and drag **Pane** into **Applications**.
 3. Open Pane. The first time macOS says it can't verify the developer: Pane is distributed outside the App Store and is not notarized yet. Press **Done**, open **System Settings › Privacy & Security**, scroll down and press **Open Anyway** next to Pane.
 4. Pane lives in the **menu bar** (top right). Click it for the panel; right-click for the quick menu; open **Settings** for everything else.
@@ -217,7 +219,7 @@ Pane follows your Mac's language; you can change it in Settings › General.
 
 ## Feedback
 
-Found a bug or have an idea? [Open an issue](../../issues/new/choose). Pane is young (version 0.2.1): reports with your Mac model, macOS version and the monitor or adapter involved help most.
+Found a bug or have an idea? [Open an issue](../../issues/new/choose). Pane is young (version 0.2.2): reports with your Mac model, macOS version and the monitor or adapter involved help most.
 
 ## Security
 

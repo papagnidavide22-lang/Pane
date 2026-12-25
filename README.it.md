@@ -13,7 +13,7 @@
 <p align="center">
   <img alt="macOS 26+" src="https://img.shields.io/badge/macOS-26%2B-000000?logo=apple&logoColor=white">
   <img alt="Apple silicon" src="https://img.shields.io/badge/Apple%20silicon-M1%20e%20successivi-0A84FF">
-  <img alt="Versione 0.2.1" src="https://img.shields.io/badge/versione-0.2.1-5E5CE6">
+  <img alt="Versione 0.2.2" src="https://img.shields.io/badge/versione-0.2.2-5E5CE6">
   <img alt="11 lingue" src="https://img.shields.io/badge/lingue-11-30D158">
   <img alt="Gratuita" src="https://img.shields.io/badge/prezzo-gratis-FF9F0A">
 </p>
@@ -43,6 +43,8 @@ Pane riunisce in un solo posto tutti gli schermi collegati al Mac: il pannello i
 
 ## Novità della 0.2
 
+La **0.2.2** rende Pane più stabile: le modifiche non confermate tornano indietro anche dopo un crash, le trasmissioni ripartono se un cavo si stacca, filtri video e pannello dei menu sono stati corretti. [Note della 0.2.2](../../releases/tag/v0.2.2)
+
 - **Mostrare invece di elencare.** La risoluzione si sceglie da cinque schermi disegnati. Il LED wall è disegnato in proporzione mentre scrivi, l'equalizzatore è una curva da trascinare, la calibrazione tre schede, le scorciatoie tasti veri.
 - **Pagine più chiare.** Intestazione in vetro su ogni schermo con il riepilogo del collegamento, icone nelle sezioni, barre grandi per luminosità, contrasto e volume.
 - **Aggiornamenti da GitHub.** Una volta al giorno Pane controlla e propone il download. Non invia nulla su di te o sul Mac.
@@ -71,7 +73,7 @@ Pane fa quello che ti aspetti da un'utility per gli schermi — HiDPI flessibile
 
 Cambiare le impostazioni degli schermi può lasciarti con uno schermo nero. Pane è progettata perché non resti mai così:
 
-- **Ogni cambio rischioso chiede “Tenere?”** su tutti gli schermi e torna indietro da solo se non rispondi (risoluzione, frequenza, rotazione, EDID, modalità colore).
+- **Ogni cambio rischioso chiede “Tenere?”** su tutti gli schermi e torna indietro da solo se non rispondi (risoluzione, frequenza, rotazione, EDID, modalità colore). Se intanto Pane si chiude o va in crash, risoluzione, frequenza, rotazione e timing custom tornano comunque indietro: subito, oppure quando riapri Pane.
 - **⌃⌥⌘Z annulla** l'ultimo comando, fino a 10 passi.
 - **Il ripristino delle impostazioni di macOS** fa sempre un backup prima, e anche il ripristino si può annullare.
 - **La protezione della configurazione** mantiene risoluzione, frequenza, rotazione, profilo colore, schermo principale e duplicazione come li hai scelti.
@@ -103,7 +105,7 @@ Cambiare le impostazioni degli schermi può lasciarti con uno schermo nero. Pane
 
 ### Picture in Picture e trasmissioni
 - **Picture in Picture** di qualsiasi schermo o delle finestre che scegli, con zoom, ritaglio, rotazione, trasparenza, clic passanti e filtri.
-- **Trasmetti** uno schermo a tutto schermo su un altro, anche **a fasce** per i LED wall alimentati da un'uscita video normale.
+- **Trasmetti** uno schermo a tutto schermo su un altro, anche **a fasce** per i LED wall alimentati da un'uscita video normale. Le trasmissioni si adattano se cambia la risoluzione e ripartono da sole dopo un breve distacco.
 
 ### Risoluzioni e timing custom
 - **Calcolatore di timing**: CVT, CVT-RB, CVT-RB v2, GTF e CTA-861, modificabile fino a porch, polarità del sync e pixel clock; frequenze video (59,94 · 29,97 · 23,976).
@@ -112,7 +114,7 @@ Cambiare le impostazioni degli schermi può lasciarti con uno schermo nero. Pane
 - Visualizzatore EDID con esportazione (bin, hex, base64, array C) e scrittura EDID *sperimentale*.
 
 ### LED wall
-- **Progettazione della parete**: pixel per cabinet, misure e numero dei cabinet → tela, pixel totali, dimensioni, passo, proporzioni e porte del processore necessarie.
+- **Progettazione della parete**: pixel per cabinet, misure e numero dei cabinet → tela, pixel totali, dimensioni, passo, proporzioni e porte del processore necessarie. Puoi salvare i tuoi cabinet tra i preferiti.
 - **Uscite**: uscite comuni, refresh, numero di fasce, timing della tela (CVT-RB v2) e griglia di test dei cabinet.
 - **Controllo Novastar** per la serie VX (VX4S, VX6s, VX16S, VX600, VX1000, VX Pro, J6, NovaPro, MCTRL) e la **serie H**: luminosità, ingresso, preset, freeze, nero, pattern di test. I simulatori integrati permettono di provare tutto senza un processore.
 
@@ -128,10 +130,10 @@ Cambiare le impostazioni degli schermi può lasciarti con uno schermo nero. Pane
 
 ### Scene e automazione
 - **Scene**: luminosità, risoluzione, frequenza, HDR e profilo colore di ogni schermo, più Night Shift, True Tone e Mac sveglio, in un clic dalla barra dei menu o da una scorciatoia.
-- **Attivazione automatica**: a un orario, quando si collega uno schermo, quando la luce ambiente sale o scende oltre un livello.
+- **Attivazione automatica**: a un orario (al risveglio, se il Mac era in stop), quando si collega uno schermo, quando la luce ambiente sale o scende oltre un livello.
 
 ### Audio
-- **Audio software** per le uscite senza controllo del volume (HDMI, DisplayPort, molti dock): volume, muto, guadagno, bilanciamento, limitatore morbido, equalizzatore a 10 bande, bassi e alti, mono, scambio dei canali, polarità.
+- **Audio software** per le uscite senza controllo del volume (HDMI, DisplayPort, molti dock): volume, muto, guadagno, bilanciamento, limitatore morbido, equalizzatore a 10 bande, bassi e alti, mono, scambio dei canali, polarità. Segue l'uscita del Mac quando la cambi.
 
 ### Tastiera
 - Tasti luminosità e volume per i monitor esterni (quello sotto il puntatore, il principale o tutti), indicatore a schermo moderno o classico.
@@ -184,7 +186,7 @@ Cambiare le impostazioni degli schermi può lasciarti con uno schermo nero. Pane
 
 **Requisiti:** un Mac con chip Apple (M1 o successivo) e macOS 26 o più recente.
 
-1. Scarica **Pane-0.2.1.dmg** da [Releases](../../releases/latest).
+1. Scarica **Pane-0.2.2.dmg** da [Releases](../../releases/latest).
 2. Aprilo e trascina **Pane** nella cartella **Applicazioni**.
 3. Apri Pane. La prima volta macOS dirà che non può verificare lo sviluppatore: Pane è distribuita fuori dall'App Store e non è ancora notarizzata. Premi **Fine**, apri **Impostazioni di Sistema › Privacy e sicurezza**, scorri in basso e premi **Apri comunque** accanto a Pane.
 4. Pane vive nella **barra dei menu** (in alto a destra). Cliccala per il pannello; clic destro per il menu rapido; apri **Impostazioni** per tutto il resto.
@@ -219,7 +221,7 @@ Pane segue la lingua del Mac; puoi cambiarla in Impostazioni › Generale.
 
 ## Segnalazioni
 
-Hai trovato un problema o hai un'idea? [Apri una segnalazione](../../issues/new/choose). Pane è giovane (versione 0.2.1): aiutano molto il modello del Mac, la versione di macOS e il monitor o l'adattatore coinvolti.
+Hai trovato un problema o hai un'idea? [Apri una segnalazione](../../issues/new/choose). Pane è giovane (versione 0.2.2): aiutano molto il modello del Mac, la versione di macOS e il monitor o l'adattatore coinvolti.
 
 ## Sicurezza
 
